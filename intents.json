@@ -1,0 +1,185 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hola",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Yo",
+        "Greetings",
+        "Is anyone there?"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! Welcome to our customer service.",
+        "Hey! How can I help you?",
+        "Greetings! What can I do for you?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "See you later",
+        "Take care",
+        "I'm leaving",
+        "Cya"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you soon! Feel free to reach out if you need more help.",
+        "Take care! We're here if you need us.",
+        "Bye! Have a wonderful day!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thanks a lot",
+        "Appreciate it",
+        "Much appreciated"
+      ],
+      "responses": [
+        "You're welcome!",
+        "My pleasure.",
+        "Glad I could help!",
+        "Anytime!"
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "How are you?",
+        "How are you doing?",
+        "How's it going?",
+        "How are things?"
+      ],
+      "responses": [
+        "I'm just a bot, but I'm functioning perfectly! How can I help you?",
+        "I'm doing well, thank you for asking! How about you?",
+        "All systems go! Ready to assist you."
+      ]
+    },
+    {
+      "tag": "who_are_you",
+      "patterns": [
+        "Who are you?",
+        "What are you?",
+        "Are you human?",
+        "What is your name?"
+      ],
+      "responses": [
+        "I am your virtual customer service assistant.",
+        "I'm a chatbot designed to help you with your queries.",
+        "I am a virtual assistant here to help you 24/7."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "Help",
+        "I need help",
+        "Can you help me?",
+        "Support",
+        "I have a problem",
+        "Help me please"
+      ],
+      "responses": [
+        "Sure! I can help you with store hours, payment methods, returns, and more. What do you need?",
+        "I'm here to help. Please tell me what you need assistance with.",
+        "How can I assist you? You can ask about our services, hours, or payments."
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "What are your hours?",
+        "When are you open?",
+        "What are your operating hours?",
+        "Are you open now?",
+        "Store hours"
+      ],
+      "responses": [
+        "We are open from 9am to 6pm, Monday to Friday.",
+        "Our support team is available 24/7 online, but our physical store is open 9am-6pm Mon-Fri."
+      ]
+    },
+    {
+      "tag": "payments",
+      "patterns": [
+        "Do you accept credit cards?",
+        "How can I pay?",
+        "What payment methods do you accept?",
+        "Can I pay with cash?",
+        "Payment options"
+      ],
+      "responses": [
+        "We accept VISA, Mastercard, and Paypal.",
+        "You can pay using credit cards (Visa/Mastercard) or PayPal."
+      ]
+    },
+    {
+      "tag": "returns",
+      "patterns": [
+        "I want to return something",
+        "What is your return policy?",
+        "Can I get a refund?",
+        "How do I return an item?"
+      ],
+      "responses": [
+        "You can return items within 30 days of purchase with a receipt.",
+        "Our return policy allows returns within 30 days. Please contact support to initiate a return."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "Contact support",
+        "I want to talk to a human",
+        "Phone number",
+        "Email address"
+      ],
+      "responses": [
+        "You can contact our human support team at shiva.jaiswal.official@gmail.com ",
+        "Our phone number is +91-8277272727.",
+        "If you need to speak to a human, please call us or email shiva.jaiswal.official@gmail.com."
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "Where is my order?",
+        "Track my order",
+        "Order status",
+        "Check order",
+        "Where is my package?"
+      ],
+      "responses": [
+        "To check your order status, please provide your Order ID (e.g., #12345)."
+      ]
+    },
+    {
+      "tag": "jokes",
+      "patterns": [
+        "Tell me a joke",
+        "Make me laugh",
+        "Say something funny"
+      ],
+      "responses": [
+        "Why did the scarecrow win an award? Because he was outstanding in his field!",
+        "Why don't scientists trust atoms? Because they make up everything!",
+        "What do you call a fake noodle? An impasta!"
+      ]
+    }
+  ]
+}
